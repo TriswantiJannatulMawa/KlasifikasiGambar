@@ -1,0 +1,10 @@
+services:
+  klasifikasi-sepatu:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: klasifikasi-citra-sepatu:latest
+    container_name: klasifikasi-sepatu-app
+    ports:
+      - "8081:8081"
+    restart: unless-stopped
