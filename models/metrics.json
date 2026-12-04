@@ -1,0 +1,206 @@
+{
+  "algorithm": "ExtraTreesClassifier",
+  "feature_names": [
+    "edge_density",
+    "edge_mean",
+    "edge_std",
+    "glcm_contrast",
+    "glcm_dissimilarity",
+    "glcm_homogeneity",
+    "glcm_energy",
+    "glcm_correlation",
+    "glcm_entropy",
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "std_r",
+    "std_g",
+    "std_b",
+    "skew_r",
+    "skew_g",
+    "skew_b",
+    "mean_h",
+    "mean_s",
+    "mean_v",
+    "std_h",
+    "std_s",
+    "std_v",
+    "lbp_0",
+    "lbp_1",
+    "lbp_2",
+    "lbp_3",
+    "lbp_4",
+    "lbp_5",
+    "lbp_6",
+    "lbp_7",
+    "lbp_8",
+    "lbp_9",
+    "spatial_band_top_density",
+    "spatial_band_mid_density",
+    "spatial_band_bot_density",
+    "spatial_band_density_std",
+    "hough_line_count",
+    "hough_line_angle_std",
+    "contour_count",
+    "contour_max_area"
+  ],
+  "classes": [
+    "berantakan",
+    "rapi"
+  ],
+  "n_samples": 184,
+  "best_params_final": {
+    "criterion": "entropy",
+    "max_features": "0.25",
+    "min_samples_leaf": "1",
+    "min_samples_split": "2",
+    "n_estimators": "250"
+  },
+  "fold_best_params": [
+    {
+      "fold": 1,
+      "criterion": "entropy",
+      "max_features": "0.22",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "n_estimators": "250"
+    },
+    {
+      "fold": 2,
+      "criterion": "entropy",
+      "max_features": "0.25",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "n_estimators": "250"
+    },
+    {
+      "fold": 3,
+      "criterion": "entropy",
+      "max_features": "0.25",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "n_estimators": "300"
+    },
+    {
+      "fold": 4,
+      "criterion": "entropy",
+      "max_features": "0.22",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "n_estimators": "300"
+    },
+    {
+      "fold": 5,
+      "criterion": "entropy",
+      "max_features": "0.22",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "n_estimators": "300"
+    }
+  ],
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "n_train": 147,
+      "n_test": 37,
+      "accuracy": 0.8378378378378378,
+      "f1_macro": 0.8367647058823529,
+      "best_cv_f1_macro": 0.7678896770909956
+    },
+    {
+      "fold": 2,
+      "n_train": 147,
+      "n_test": 37,
+      "accuracy": 0.7297297297297297,
+      "f1_macro": 0.7247023809523809,
+      "best_cv_f1_macro": 0.8026135656766915
+    },
+    {
+      "fold": 3,
+      "n_train": 147,
+      "n_test": 37,
+      "accuracy": 0.7837837837837838,
+      "f1_macro": 0.7836257309941521,
+      "best_cv_f1_macro": 0.7668124012110689
+    },
+    {
+      "fold": 4,
+      "n_train": 147,
+      "n_test": 37,
+      "accuracy": 0.8378378378378378,
+      "f1_macro": 0.8377192982456141,
+      "best_cv_f1_macro": 0.7832543949479434
+    },
+    {
+      "fold": 5,
+      "n_train": 148,
+      "n_test": 36,
+      "accuracy": 0.8333333333333334,
+      "f1_macro": 0.8333333333333334,
+      "best_cv_f1_macro": 0.7623749279703118
+    }
+  ],
+  "aggregate_metrics": {
+    "accuracy": 0.8043478260869565,
+    "accuracy_mean_per_fold": 0.8045045045045045,
+    "accuracy_std_per_fold": 0.04260032582896177,
+    "f1_macro": 0.8041395623891188,
+    "f1_mean_per_fold": 0.8032290898815665,
+    "f1_std_per_fold": 0.04420681662881566,
+    "precision_macro": 0.8049531935063396,
+    "recall_macro": 0.804088384733546,
+    "roc_auc": 0.8766985702469574
+  },
+  "confusion_matrix": [
+    [
+      77,
+      16
+    ],
+    [
+      20,
+      71
+    ]
+  ],
+  "top_feature_importance": [
+    {
+      "feature": "lbp_3",
+      "importance": 0.04619587471374227
+    },
+    {
+      "feature": "mean_h",
+      "importance": 0.04612980630456064
+    },
+    {
+      "feature": "lbp_7",
+      "importance": 0.03452804205491444
+    },
+    {
+      "feature": "lbp_1",
+      "importance": 0.03436026528743832
+    },
+    {
+      "feature": "lbp_9",
+      "importance": 0.030487220644495022
+    },
+    {
+      "feature": "spatial_band_density_std",
+      "importance": 0.030039667963325897
+    },
+    {
+      "feature": "spatial_band_mid_density",
+      "importance": 0.03002861344702755
+    },
+    {
+      "feature": "skew_g",
+      "importance": 0.029093627187373825
+    },
+    {
+      "feature": "lbp_4",
+      "importance": 0.028464876042374396
+    },
+    {
+      "feature": "lbp_6",
+      "importance": 0.02806453208318101
+    }
+  ]
+}
